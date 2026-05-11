@@ -5,6 +5,7 @@ enum DeveloperInfo: String, CaseIterable, Identifiable {
     case name = "Name"
     case role = "Role"
     case favoriteAnimal = "Favorite Animal"
+    case favouriteLanguage = "Favourite Language"
     
     var id: String { rawValue }
     
@@ -21,6 +22,9 @@ enum DeveloperInfo: String, CaseIterable, Identifiable {
             
         case .favoriteAnimal:
             return "Turtles"
+            
+        case .favouriteLanguage:
+            return "Python"
         }
     }
 }
