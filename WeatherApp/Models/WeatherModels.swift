@@ -10,8 +10,8 @@ struct ForecastItem: Codable, Identifiable {
     let id = UUID()
     
     let dt_txt: String
-    let main: Main
-    let weather: [Weather]
+    let main: Main      // Stores temp / humidity
+    let weather: [Weather]      // Stores weather desc + icon code
     
     enum CodingKeys: String, CodingKey {
         case dt_txt

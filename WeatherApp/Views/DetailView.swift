@@ -2,7 +2,7 @@ import SwiftUI
 
 struct DetailView: View {
     
-    let forecast: ForecastItem
+    let forecast: ForecastItem          // shows date/time, temp, weather desc, humidity, icon
     
     var body: some View {
         
@@ -26,7 +26,7 @@ struct DetailView: View {
             
             if let icon = forecast.weather.first?.icon {
                 
-                AsyncImage(
+                AsyncImage(     // Weather icon
                     url: URL(
                         string:
                         "https://openweathermap.org/img/wn/\(icon)@2x.png"

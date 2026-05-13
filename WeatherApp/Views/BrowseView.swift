@@ -2,11 +2,11 @@ import SwiftUI
 
 struct BrowseView: View {
     
-    @StateObject var viewModel = WeatherViewModel()
+    @StateObject var viewModel = WeatherViewModel()     // persistant view model instance
     
     @State private var selectedCity: City = .newYork
     
-    @State private var showWeather = false
+    @State private var showWeather = false      // show results view
     
     var body: some View {
         

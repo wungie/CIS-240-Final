@@ -9,7 +9,7 @@ enum DeveloperInfo: String, CaseIterable, Identifiable {
     
     var id: String { rawValue }
     
-    // Computed Property
+    // Computed property
     var value: String {
         
         switch self {

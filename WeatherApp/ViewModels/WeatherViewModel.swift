@@ -11,6 +11,7 @@ class WeatherViewModel: ObservableObject {
     @Published var errorMessage: String?
     
     @AppStorage("apiKey") private var apiKey: String = ""
+    //Will store locally with user defaults
     
     func fetchWeather(for city: City) {
         

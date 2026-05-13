@@ -20,7 +20,7 @@ struct WeatherResultsView: View {
                 
             } else {
                 
-                List(viewModel.forecasts) { forecast in
+                List(viewModel.forecasts) { forecast in         // loops through the forecast array
                     
                     NavigationLink(
                         destination:
